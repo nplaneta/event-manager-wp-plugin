@@ -1,0 +1,15 @@
+.em-event-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+.em-event {
+    border: 1px solid #ddd;
+    padding: 15px;
+    background: #fff;
+    border-radius: 5px;
+}
+.em-event h3 {
+    margin-top: 0;
+    color: #333;
+}
